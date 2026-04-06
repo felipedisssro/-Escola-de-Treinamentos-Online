@@ -1,0 +1,32 @@
+h1{
+     color: #000000 !important; 
+    font-family:cursive;
+    text-align: center;
+    text-decoration: underline;
+}
+#id {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 20px;
+    text-align: justify;
+}
+
+a {
+    color: #0400ff !important; 
+    text-decoration: none;     
+}
+
+
+
+fieldset {
+  border: 5px solid #469ed8; 
+  padding: 20px;          
+  border-radius: 5px;    
+}
+
+button {
+    color: #469ed8; 
+    border: 2px solid #000000; 
+  padding: 2px;          
+  border-radius: 5px;
+}
